@@ -6,3 +6,8 @@
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/TripEvent.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/TripEventRepository.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/TripState.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/GeoIndex.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/GeoIndexHealth.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/NearbyDriver.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/PostgisGeoIndex.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/RedisGeoIndex.java

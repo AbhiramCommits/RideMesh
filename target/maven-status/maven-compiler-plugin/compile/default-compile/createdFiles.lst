@@ -1,8 +1,13 @@
-com/ridemesh/domain/RideRequestRepository.class
+com/ridemesh/geo/GeoIndex.class
 com/ridemesh/domain/TripState.class
 com/ridemesh/domain/TripEvent.class
-com/ridemesh/domain/TripEventRepository.class
+com/ridemesh/geo/RedisGeoIndex.class
 com/ridemesh/RideMeshApplication.class
 com/ridemesh/domain/Driver.class
-com/ridemesh/domain/RideRequest.class
 com/ridemesh/domain/DriverRepository.class
+com/ridemesh/geo/NearbyDriver.class
+com/ridemesh/domain/RideRequestRepository.class
+com/ridemesh/geo/GeoIndexHealth.class
+com/ridemesh/domain/TripEventRepository.class
+com/ridemesh/geo/PostgisGeoIndex.class
+com/ridemesh/domain/RideRequest.class
