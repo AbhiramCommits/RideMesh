@@ -1,2 +1,3 @@
+com/ridemesh/matching/MatchingServiceUnitTest.class
 com/ridemesh/geo/GeoDistanceTest.class
 com/ridemesh/surge/TraceReplayerTest.class

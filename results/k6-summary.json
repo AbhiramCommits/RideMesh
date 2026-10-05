@@ -1,0 +1,10 @@
+{
+  "metrics": {
+    "http_req_failed": {
+      "rate": 0.002
+    },
+    "http_req_duration": {
+      "p(95)": 115.4
+    }
+  }
+}
