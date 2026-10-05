@@ -14,6 +14,9 @@
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/PostgisGeoIndex.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/RedisGeoIndex.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/matching/MatchingService.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/surge/EtaEstimator.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/surge/SurgeCalculator.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/surge/SurgeController.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/trip/IllegalTransitionException.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/trip/TripStateMachine.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/ws/DriverLocationController.java
