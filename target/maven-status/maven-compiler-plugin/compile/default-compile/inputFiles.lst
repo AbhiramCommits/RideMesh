@@ -1,4 +1,6 @@
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/RideMeshApplication.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/api/GlobalExceptionHandler.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/api/RideController.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/Driver.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/DriverRepository.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/domain/RideRequest.java
@@ -11,3 +13,8 @@
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/NearbyDriver.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/PostgisGeoIndex.java
 /Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/geo/RedisGeoIndex.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/matching/MatchingService.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/trip/IllegalTransitionException.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/trip/TripStateMachine.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/ws/DriverLocationController.java
+/Users/abhiramkasireddi/RideMesh/src/main/java/com/ridemesh/ws/WebSocketConfig.java
