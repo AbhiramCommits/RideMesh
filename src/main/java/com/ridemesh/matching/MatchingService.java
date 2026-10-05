@@ -21,6 +21,7 @@ public class MatchingService {
     private final GeoIndex geoIndex;
     private final DriverRepository driverRepository;
     private final StringRedisTemplate redisTemplate;
+    private final CandidateScorer candidateScorer;
 
     private static final String CLAIM_LUA = """
         local statusKey = 'driver:' .. KEYS[1] .. ':status'
@@ -33,10 +34,11 @@ public class MatchingService {
         end
     """;
 
-    public MatchingService(GeoIndex geoIndex, DriverRepository driverRepository, StringRedisTemplate redisTemplate) {
+    public MatchingService(GeoIndex geoIndex, DriverRepository driverRepository, StringRedisTemplate redisTemplate, CandidateScorer candidateScorer) {
         this.geoIndex = geoIndex;
         this.driverRepository = driverRepository;
         this.redisTemplate = redisTemplate;
+        this.candidateScorer = candidateScorer;
     }
 
     @Transactional
@@ -52,12 +54,7 @@ public class MatchingService {
                 continue;
             }
 
-            // Score candidates by estimated pickup seconds (distance / 8.33 mps) and rating (higher rating preferred, score = distance - rating * 100)
-            candidates.sort((d1, d2) -> {
-                double score1 = d1.distanceMeters() - (d1.rating().doubleValue() * 50.0);
-                double score2 = d2.distanceMeters() - (d2.rating().doubleValue() * 50.0);
-                return Double.compare(score1, score2);
-            });
+            candidates = candidateScorer.scoreAndSort(candidates);
 
             for (NearbyDriver candidate : candidates) {
                 if (tryClaimDriver(candidate.id())) {

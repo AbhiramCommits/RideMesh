@@ -1,3 +1,4 @@
+com/ridemesh/matching/DefaultCandidateScorer.class
 com/ridemesh/api/GlobalExceptionHandler.class
 com/ridemesh/geo/GeoIndex.class
 com/ridemesh/surge/EtaEstimator.class
@@ -9,6 +10,7 @@ com/ridemesh/domain/Driver.class
 com/ridemesh/ws/WebSocketConfig.class
 com/ridemesh/surge/SurgeController.class
 com/ridemesh/trip/TripStateMachine.class
+com/ridemesh/config/DriverProperties.class
 com/ridemesh/trip/TripStateMachine$1.class
 com/ridemesh/geo/GeoIndexHealth.class
 com/ridemesh/domain/TripEventRepository.class
@@ -22,8 +24,11 @@ com/ridemesh/api/RideRequestDto.class
 com/ridemesh/ws/DriverPingMessage.class
 com/ridemesh/geo/NearbyDriver.class
 com/ridemesh/api/DriverStatusDto.class
+com/ridemesh/config/EtaProperties.class
 com/ridemesh/api/TransitionDto.class
 com/ridemesh/domain/RideRequestRepository.class
 com/ridemesh/matching/MatchingService.class
 com/ridemesh/api/RideController.class
+com/ridemesh/config/SurgeProperties.class
+com/ridemesh/matching/CandidateScorer.class
 com/ridemesh/geo/PostgisGeoIndex.class

@@ -25,6 +25,7 @@ class MatchingServiceUnitTest {
     private DriverRepository driverRepository;
     private StringRedisTemplate redisTemplate;
     private HashOperations<String, Object, Object> hashOperations;
+    private CandidateScorer candidateScorer;
     private MatchingService matchingService;
 
     @SuppressWarnings("unchecked")
@@ -33,10 +34,11 @@ class MatchingServiceUnitTest {
         geoIndex = Mockito.mock(GeoIndex.class);
         driverRepository = Mockito.mock(DriverRepository.class);
         redisTemplate = Mockito.mock(StringRedisTemplate.class);
+        candidateScorer = Mockito.mock(CandidateScorer.class);
         hashOperations = Mockito.mock(HashOperations.class);
         when(redisTemplate.opsForHash()).thenReturn(hashOperations);
 
-        matchingService = new MatchingService(geoIndex, driverRepository, redisTemplate);
+        matchingService = new MatchingService(geoIndex, driverRepository, redisTemplate, candidateScorer);
     }
 
     @Test
@@ -63,6 +65,8 @@ class MatchingServiceUnitTest {
         
         when(redisTemplate.execute(any(org.springframework.data.redis.core.script.RedisScript.class), anyList()))
                 .thenReturn(1L);
+
+        when(candidateScorer.scoreAndSort(anyList())).thenAnswer(inv -> inv.getArgument(0));
 
         UUID matched = matchingService.match(request);
         assertEquals(driverId, matched, "Should match the driver successfully");
