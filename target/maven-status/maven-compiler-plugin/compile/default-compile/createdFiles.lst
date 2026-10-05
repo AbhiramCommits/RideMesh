@@ -1,0 +1,8 @@
+com/ridemesh/domain/RideRequestRepository.class
+com/ridemesh/domain/TripState.class
+com/ridemesh/domain/TripEvent.class
+com/ridemesh/domain/TripEventRepository.class
+com/ridemesh/RideMeshApplication.class
+com/ridemesh/domain/Driver.class
+com/ridemesh/domain/RideRequest.class
+com/ridemesh/domain/DriverRepository.class
